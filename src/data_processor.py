@@ -19,8 +19,8 @@ class DataProcessor:
                 lambda x: x["Date"]["date"]["start"]
                 if x["Date"] and x["Date"]["date"] else None),
             "Problem Title": df["properties"].apply(
-                lambda x: x["Name"]["title"][0]["text"]["content"]
-                if x["Name"] and x["Name"]["title"] else None),
+                lambda x: x["Problem Title"]["title"][0]["text"]["content"]
+                if x["Problem Title"] and x["Problem Title"]["title"] else None),
             "URL": df["url"]
         })
 
